@@ -1,0 +1,10 @@
+/* SPDX-License-Identifier: (GPL-2.0-only OR BSD-2-Clause) */
+
+#ifndef _DT_BINDINGS_ADI_AD7768_H
+#define _DT_BINDINGS_ADI_AD7768_H
+
+#define AD7768_POWER_MODE_LOW_POWER	0
+#define AD7768_POWER_MODE_MEDIAN	1
+#define AD7768_POWER_MODE_FAST		2
+
+#endif /* _DT_BINDINGS_ADI_AD7768_H */
