@@ -1,4 +1,5 @@
 *.c   diff=cpp
 *.h   diff=cpp
-*.dtsi diff=dts
-*.dts  diff=dts
+*.dtsi diff=dts text eol=lf
+*.dts  diff=dts text eol=lf
+arch/arm/configs/*defconfig text eol=lf
