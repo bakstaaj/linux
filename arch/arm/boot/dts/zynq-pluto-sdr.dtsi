@@ -52,6 +52,7 @@
 
 &gem0 {
 	status = "okay";
+	local-mac-address = [00 0a 35 00 01 22];
 	phy-mode = "rgmii-id";
 	phy-handle = <&ethernet_phy>;
 	pinctrl-names = "default";
